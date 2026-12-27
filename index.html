@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ahnaf Atef — Embedded Intelligence & Smart Materials Engineer | Power Electronics & EV Charging Systems." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://raw.githubusercontent.com https://avatars.githubusercontent.com data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'none';" />
+  <title>Ahnaf Atef — Embedded Intelligence &amp; Power Electronics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#about" data-section="about" aria-label="Ahnaf Atef Home">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-text">
+          <span class="brand-name">Ahnaf Atef</span>
+          <span class="brand-sub">REV 2.0 // PORTFOLIO</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a class="nav-link is-active" href="#about" data-section="about"><span class="nav-idx">01</span> About</a>
+        <a class="nav-link" href="#projects" data-section="projects"><span class="nav-idx">02</span> Projects</a>
+        <a class="nav-link" href="#skills" data-section="skills"><span class="nav-idx">03</span> Skills</a>
+        <a class="nav-link" href="#experience" data-section="experience"><span class="nav-idx">04</span> Experience</a>
+        <a class="nav-link" href="#contact" data-section="contact"><span class="nav-idx">05</span> Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="mode-switch"
+          id="themeToggle"
+          role="switch"
+          aria-checked="false"
+          aria-label="Switch between Datasheet Light Mode and Lab Bench Dark Mode"
+        >
+          <span class="mode-track" aria-hidden="true">
+            <span class="mode-thumb"></span>
+          </span>
+          <span class="mode-label" id="themeToggleLabel">DATASHEET</span>
+        </button>
+
+        <a class="btn btn-primary btn-cv" id="cvHeaderBtn" href="assets/cv.pdf" download>
+          Download CV
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="copper-bus" id="copperBus" aria-hidden="true">
+      <div class="copper-bus-track">
+        <div class="bus-progress" id="busProgress"></div>
+        <div class="trace-pulse" id="tracePulse"></div>
+      </div>
+      <div class="bus-vias" id="busVias"></div>
+      <div class="bus-head" id="busHead"></div>
+      <div class="bus-readout" id="busReadout">
+        <span class="bus-readout-dot"></span>
+        <span id="busReadoutText">BUS 00% · 0.0V</span>
+      </div>
+      <div class="copper-node copper-node-left"></div>
+      <div class="copper-node copper-node-right"></div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- 01 // ABOUT (HERO) -->
+    <section class="section hero-section" id="about" tabindex="-1">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-tag">01 // ABOUT</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-ref">SPEC: SYS-OVERVIEW</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill" id="heroStatusPill">
+              <span class="status-led" aria-hidden="true"></span>
+              <span id="heroStatusText">Hamm, Germany · Open to Werkstudent &amp; Internships</span>
+            </div>
+
+            <h1 class="hero-name" id="heroName">Ahnaf Atef</h1>
+            <p class="hero-role" id="heroRole">Embedded Intelligence &amp; Smart Materials Engineer | Power Electronics &amp; EV Charging Systems</p>
+
+            <div class="pillars" id="heroPillars" aria-label="Focus Pillars"></div>
+
+            <p class="hero-bio" id="heroBio"></p>
+
+            <blockquote class="hero-quote" id="heroQuote">
+              <p id="heroQuoteText"></p>
+              <footer id="heroQuoteSub"></footer>
+            </blockquote>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects" data-section="projects">Explore Projects</a>
+              <a class="btn btn-outline" id="heroCvBtn" href="assets/cv.pdf" download>Download CV</a>
+            </div>
+          </div>
+
+          <div class="hero-instruments">
+            <div class="panel portrait-panel">
+              <div class="panel-header">
+                <span class="panel-title">UNIT ID // PORTRAIT</span>
+                <span class="panel-badge" id="portraitBadge">SLOT: assets/profile.jpg</span>
+              </div>
+              <div class="portrait-frame">
+                <img
+                  id="portraitImg"
+                  class="portrait-img"
+                  src="assets/profile.jpg"
+                  alt="Portrait of Ahnaf Atef"
+                  loading="eager"
+                />
+                <div class="portrait-fallback" id="portraitFallback" aria-hidden="true">
+                  <svg class="reticle-svg" viewBox="0 0 180 180" fill="none">
+                    <circle cx="90" cy="90" r="64" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" opacity="0.55" />
+                    <circle cx="90" cy="90" r="42" stroke="currentColor" stroke-width="1" opacity="0.45" />
+                    <line x1="90" y1="12" x2="90" y2="34" stroke="currentColor" stroke-width="1.2" />
+                    <line x1="90" y1="146" x2="90" y2="168" stroke="currentColor" stroke-width="1.2" />
+                    <line x1="12" y1="90" x2="34" y2="90" stroke="currentColor" stroke-width="1.2" />
+                    <line x1="146" y1="90" x2="168" y2="90" stroke="currentColor" stroke-width="1.2" />
+                    <text x="90" y="96" text-anchor="middle" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="26" font-weight="600">AA</text>
+                  </svg>
+                  <p class="fallback-caption">DROP PHOTO AT assets/profile.jpg</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel scope-panel" aria-label="Interactive Signal Monitor">
+              <div class="panel-header">
+                <span class="panel-title">CH1/CH2 // SIGNAL MONITOR</span>
+                <span class="panel-badge scope-status" id="scopeStatus">LIVE · TRIG</span>
+              </div>
+
+              <div class="scope-presets" id="scopePresetBtns" role="group" aria-label="Signal waveform presets"></div>
+
+              <div class="scope-screen-wrap">
+                <canvas id="scopeCanvas" class="scope-canvas" width="520" height="190" aria-label="Live oscilloscope signal waveform"></canvas>
+              </div>
+
+              <div class="scope-controls">
+                <label class="scope-freq-control" for="scopeFreq">
+                  <span class="mono-label">TIMEBASE <strong id="scopeFreqVal">1.0×</strong></span>
+                  <input type="range" id="scopeFreq" min="0.5" max="3" step="0.1" value="1" />
+                </label>
+                <button type="button" class="btn btn-sm btn-outline" id="scopeToggleBtn">Pause</button>
+              </div>
+
+              <div class="scope-readout" id="scopeReadout">UART 115.2 kbps · 8N1 · XOR CHK: OK</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // PROJECTS -->
+    <section class="section" id="projects" tabindex="-1">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-tag">02 // PROJECTS</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-ref">AUTO-SYNC: GITHUB / TECHRO0</span>
+        </div>
+
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Hardware &amp; Firmware Datasheets</h2>
+            <p class="section-subtitle">
+              Public non-fork repositories from GitHub formatted as component spec sheets. Click any card to inspect full details.
+            </p>
+          </div>
+
+          <div class="sync-bar">
+            <span class="sync-pill" id="syncPill">
+              <span class="sync-dot" id="syncStatusDot" aria-hidden="true"></span>
+              <span id="syncStatusText">CONNECTING // TECHRO0</span>
+            </span>
+            <button type="button" class="btn btn-sm btn-outline" id="syncRefreshBtn">Refresh</button>
+          </div>
+        </div>
+
+        <div class="active-filter-bar" id="activeFilterBar" hidden>
+          <span class="mono-label">PINOUT FILTER: <strong id="activeFilterLabel">ALL</strong></span>
+          <button type="button" class="btn btn-sm btn-outline" id="clearFilterBtn">Clear Filter</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 03 // SKILLS -->
+    <section class="section" id="skills" tabindex="-1">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-tag">03 // SKILLS</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-ref">INTERACTIVE PINOUT</span>
+        </div>
+
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Subsystem Skill Pinout</h2>
+            <p class="section-subtitle">
+              Select a hardware subsystem pin below to highlight matching projects in 02 // Projects and inspect the associated toolchain.
+            </p>
+          </div>
+        </div>
+
+        <div class="pinout-grid" id="skillPinoutGrid" role="group" aria-label="Skill subsystem filter"></div>
+
+        <div class="panel pinout-detail" id="skillDetailPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 04 // EXPERIENCE -->
+    <section class="section" id="experience" tabindex="-1">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-tag">04 // EXPERIENCE</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-ref">INDUSTRY · RESEARCH · EDU</span>
+        </div>
+
+        <div class="section-header-row">
+          <div>
+            <h2 class="section-title">Experience, Research &amp; Education</h2>
+            <p class="section-subtitle">
+              Physical hardware prototypes, EV battery/BMS engineering work, thesis research, and academic progression.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline" id="experienceTimeline"></div>
+
+        <div class="strip-wrap">
+          <div class="panel-header strip-header">
+            <span class="panel-title">CERTIFICATIONS, AWARDS &amp; LEADERSHIP</span>
+            <span class="panel-badge">LOG: 2021 – 2024</span>
+          </div>
+          <div class="achievements-strip" id="achievementsStrip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // CONTACT -->
+    <section class="section" id="contact" tabindex="-1">
+      <div class="container">
+        <div class="section-meta">
+          <span class="section-tag">05 // CONTACT</span>
+          <span class="section-rule" aria-hidden="true"></span>
+          <span class="section-ref">MINIMIZED PUBLIC I/O</span>
+        </div>
+
+        <div class="contact-panel panel">
+          <div class="contact-intro">
+            <h2 class="section-title">Open a Connection</h2>
+            <p class="section-subtitle">
+              Available for Werkstudent and Internship opportunities in Embedded Systems, Power Electronics, and EV Charging. Personal phone numbers and street addresses are intentionally excluded from this public repository.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <span class="contact-label">LOCATION</span>
+              <p class="contact-value" id="contactLocation">Hamm, Germany</p>
+              <span class="contact-note">Remote / Hybrid / On-site (NRW)</span>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">EMAIL (BOT-SHIELDED)</span>
+              <p class="contact-value mono-small" id="emailMaskedText">PROTECTED // CLICK TO COPY</p>
+              <div class="contact-card-actions">
+                <button type="button" class="btn btn-sm btn-primary" id="copyEmailBtn">Copy Email</button>
+                <span class="copy-status" id="emailStatus" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">PROFILES</span>
+              <div class="profile-links">
+                <a class="btn btn-sm btn-outline" id="contactLinkedin" href="https://www.linkedin.com/in/ahnaf-atef-20ahnaf66" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="btn btn-sm btn-outline" id="contactGithub" href="https://github.com/Techro0" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+              <span class="contact-note">Direct links open in a new tab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footerText">© <span id="footerYear">2026</span> Ahnaf Atef · Built as a zero-backend engineering portfolio.</p>
+      <p class="footer-meta">DATASHEET / LAB BENCH · NO TRACKERS</p>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL DRAWER -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside
+    class="project-drawer"
+    id="projectDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawerTitle"
+    hidden
+  >
+    <div class="drawer-top">
+      <span class="mono-label" id="drawerPartNo">PART NO // —</span>
+      <button type="button" class="btn btn-sm btn-outline" id="drawerCloseBtn" aria-label="Close datasheet drawer">Close ✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-visual" id="drawerVisual"></div>
+      <h3 class="drawer-title" id="drawerTitle">Project Title</h3>
+      <div class="drawer-meta" id="drawerMeta"></div>
+      <p class="drawer-desc" id="drawerDesc"></p>
+
+      <div class="drawer-block">
+        <span class="drawer-label">SUBSYSTEM PINOUT</span>
+        <div class="tag-row" id="drawerSubsystems"></div>
+      </div>
+
+      <div class="drawer-block">
+        <span class="drawer-label">DETECTED STACK &amp; TOPICS</span>
+        <div class="tag-row" id="drawerTags"></div>
+      </div>
+
+      <div class="drawer-actions" id="drawerActions"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
