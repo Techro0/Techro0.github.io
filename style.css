@@ -74,7 +74,10 @@
 [hidden] {
   display: none !important;
 }
-
+html,
+body {
+  overflow-x: clip;
+}
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
@@ -400,7 +403,7 @@ input {
 .bus-head {
   position: absolute;
   top: 50%;
-  left: clamp(5px, var(--bus-pct), calc(100% - 5px));
+  left: clamp(10px, var(--bus-pct), calc(100% - 10px));
   width: 9px;
   height: 9px;
   border-radius: 50%;
