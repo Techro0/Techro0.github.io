@@ -1,8 +1,3 @@
-/* ==========================================================================
-   Ahnaf Atef — Phase 3 Hybrid Theme Stylesheet (Consolidated)
-   Default: Technical Datasheet (Light) | Secondary: Lab Bench / PCB (Dark)
-   ========================================================================== */
-
 :root,
 [data-theme="light"] {
   --bg: #f8fafc;
