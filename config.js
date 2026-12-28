@@ -1,8 +1,3 @@
-/* ==========================================================================
-   config.js — Phase 3 Easy-Edit Configuration ("config.h" for your portfolio)
-   Edit your bio, GitHub overrides, thumbnails, skills, and experience here.
-   ========================================================================== */
-
 window.PORTFOLIO_CONFIG = {
   profile: {
     name: "Ahnaf Atef",
@@ -13,11 +8,11 @@ window.PORTFOLIO_CONFIG = {
       "Intelligent Embedded Solutions",
       "EV Charging Systems"
     ],
-    bio: "Electrical and Electronic Engineer pursuing an M.Sc. in Smart Materials and Systems in Germany, focused on EV battery/BMS validation, embedded firmware, and IoT-integrated hardware.",
-    quote: "“It is not what you look at that matters, but what you see.”",
-    quoteSub: "— striving to look beyond the surface.",
-    portraitPath: "assets/profile.jpg",
-    cvPath: "assets/cv.pdf" // Upload Web Edition PDF (no phone number) before launch
+    bio: "Electrical and Electronic Engineer pursuing a M.Sc. in Smart Materials and Systems in Germany, focused on EV battery/BMS validation, embedded firmware, and IoT-integrated hardware.",
+    quote: "“It is not what you look at that matters, but what you see. Striving to look beyond the surface.”",
+    quoteSub: "— Henry David Thoreau",
+    portraitPath: "assets/ahnafatef.jpg",
+    cvPath: "assets/ahnafatef_cv.pdf" // Upload Web Edition PDF
   },
 
   contact: {
@@ -96,7 +91,6 @@ window.PORTFOLIO_CONFIG = {
     }
   },
 
-  // Optional non-GitHub hardware list (kept empty per Phase 1 decision:
   // physical hardware stays inside 04 // Experience).
   featuredHardware: [],
 
@@ -258,7 +252,7 @@ window.PORTFOLIO_CONFIG = {
       org: "Bergische Universität Wuppertal · Germany",
       date: "2026 – Present",
       bullets: [
-        "Graduate focus on smart materials, functional systems, and modern sensor/actuator integration."
+        "Focus on Circuits, Devices and Systems, smart materials, functional systems, and modern sensor/actuator integration."
       ]
     },
     {
@@ -268,19 +262,19 @@ window.PORTFOLIO_CONFIG = {
       org: "ZEROOZEN · EV Smart Battery Pack & Advanced BMS Manufacturer",
       date: "Nov 2022 – Jun 2023",
       bullets: [
-        "Assembled a fast-charging smart charging prototype for EV battery systems.",
-        "Led R&D on an IoT battery monitoring system integrating Google Firebase, GSM, and NEO-5M/6M GPS.",
-        "Designed and implemented two electronic/IC testing products for hardware verification."
+        "Assembled a Prototype of a Smart Charging System enabled Fast Charging.",
+        "R&D an IOT integrated Battery Monitoring System utilizing google firebase, GSM and NEO 5M, 6M GPS.",
+        "Designed and implemented two testing products by integrating electronic components and ICs."
       ]
     },
     {
-      type: "Research · FYDP Thesis",
+      type: "Research · FYDP (Final Year Design Project) Thesis",
       kind: "research",
       title: "Foldable and Portable Solar Module Based Power Generation and Management System",
       org: "Undergraduate Thesis — The Bangladesh Army Perspective",
       date: "Jan 2022 – Dec 2022",
       bullets: [
-        "Designed a portable foldable solar power generation and power management concept tailored for field deployment."
+        "The aim of our FYDP was to make a prototype for Military Portable camps (consists of 8-10 members). Our system will manage the whole squads Communication segment power requirement through renewable energy source (for this project we designed and developed foldable, light-weight and portable Photo-Voltaic Module), convey the present state of current consumption, battery storage and suggest them the next day power consumption through our developed algorithm."
       ]
     },
     {
@@ -290,15 +284,15 @@ window.PORTFOLIO_CONFIG = {
       org: "BRAC University · Dhaka, Bangladesh",
       date: "2019 – 2022",
       bullets: [
-        "CGPA: 3.29 · Focused on power engineering, embedded hardware, and electronics design."
+        "CGPA: 3.29 (German Grade: 2.0) · Focused on power engineering, embedded hardware, and electronics design."
       ]
     }
   ],
 
   achievements: [
-    { year: "2024", text: "Stanford University Code in Place — Python Certificate" },
-    { year: "2022", text: "Cisco IoT Fundamentals: Connecting Things Workshop" },
-    { year: "2022", text: "Champion, Soccer Robot — SPECTRA 2.0, BUEEC" },
+    { year: "2024", text: "Certificate of Completion “Stanford University Code in Place – 2024” Python campaign" },
+    { year: "2022", text: "Completed a Cisco training workshop on “IOT Fundamentals: Connecting Things”." },
+    { year: "2022", text: "Champion at the segment of Soccer Robot in SPECTRA 2.0 organized by (BRAC University Electrical and Electronics Club)." },
     { year: "2021", text: "Treasurer, IEEE RAS BRACU SBC & Director of Editorial and Publications, BUEEC" }
   ]
 };
